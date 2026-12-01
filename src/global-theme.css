@@ -1,0 +1,220 @@
+/* NovaMind site theme: midnight navy, cyan, blue and indigo from the logo. */
+:root {
+  color-scheme: dark;
+  --navy: #061126;
+  --navy-light: #0c1a33;
+  --blue: #2876f0;
+  --blue-soft: rgba(40, 118, 240, .14);
+  --cyan: #35c8f4;
+  --text: #f5f8ff;
+  --muted: #a5b3cb;
+  --bg: #061126;
+  --bg-alt: #09162b;
+  --border: rgba(158,191,241,.14);
+  --radius: 18px;
+  --shadow: 0 24px 70px rgba(0, 0, 0, .34);
+  --container: 1240px;
+  --accent: #35c8f4;
+  --accent-bg: rgba(53, 200, 244, .12);
+  --accent-border: rgba(53, 200, 244, .6);
+  --contact-blue: #35c8f4;
+  --contact-blue-light: #78dcff;
+  --nm-bg: #061126;
+  --nm-panel: #0c1a33;
+  --nm-lime: #35c8f4;
+  --nm-accent: #35c8f4;
+  --nm-blue: #2876f0;
+  --nm-violet: #6253ed;
+  --nm-white: #f5f8ff;
+  --nm-muted: #a5b3cb;
+  --nm-line: rgba(158,191,241,.14);
+}
+
+html { background: var(--nm-bg); scroll-behavior: smooth; }
+body {
+  color: var(--nm-white);
+  background:
+    radial-gradient(ellipse at 85% 0%, rgba(53,200,244,.08), transparent 30rem),
+    radial-gradient(ellipse at 5% 50%, rgba(98,83,237,.055), transparent 35rem),
+    var(--nm-bg);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+
+::selection { color: #071328; background: var(--nm-lime); }
+a { color: inherit; }
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+.container { width: min(100% - 48px, var(--container)); }
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--nm-white);
+  font-weight: 750;
+  letter-spacing: -.045em;
+  line-height: 1.08;
+}
+h1, h2 { text-wrap: balance; }
+p { color: var(--nm-muted); }
+.eyebrow, [class*="eyebrow"], [class*="kicker"] {
+  color: var(--nm-lime) !important;
+  letter-spacing: .15em;
+}
+
+/* Keep the site consistently dark while preserving each page's layout and imagery. */
+section, main, [class*="section"] {
+  color: var(--nm-white);
+  background-color: var(--nm-bg);
+}
+[class*="section-title"] h1,
+[class*="section-title"] h2,
+[class*="section-title"] h3,
+.section-title h2 { color: var(--nm-white) !important; }
+[class*="section-title"] p, .lead { color: var(--nm-muted) !important; }
+
+/* Shared premium panels. */
+[class*="card"], .card, .service-card, .pricing-card, .team-card,
+[class*="feature"], [class*="testimonial"] {
+  border-color: var(--nm-line) !important;
+  color: var(--nm-white);
+}
+.card, [class*="service-card"], [class*="pricing-card"], [class*="team-card"],
+[class*="testimonial-card"], [class*="feature-card"] {
+  background: linear-gradient(145deg, rgba(16,31,57,.96), rgba(9,21,42,.96)) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 14px 40px rgba(0,0,0,.14);
+}
+[class*="card"] h2, [class*="card"] h3, [class*="card"] h4,
+[class*="card"] strong, [class*="feature"] h3, [class*="testimonial"] h3 { color: var(--nm-white); }
+[class*="card"] p, [class*="feature"] p, [class*="testimonial"] p { color: var(--nm-muted); }
+
+/* Navigation and calls to action. */
+.nav { padding-top: 14px !important; }
+.nav__inner {
+  border-color: var(--nm-line) !important;
+  border-radius: 16px !important;
+  background: rgba(5,14,31,.88) !important;
+  box-shadow: 0 12px 40px rgba(0,0,0,.28) !important;
+}
+.nav__inner::before, .nav::before { opacity: .18 !important; }
+.nav__links > a:not(.nav__cta), .nav__dropdown-button { color: #c1c3b9 !important; }
+.nav__links > a:not(.nav__cta):hover, .nav__dropdown-button:hover,
+.nav__links > a.is-active { color: var(--nm-white) !important; }
+.nav__links > a.is-active::after { background: var(--nm-lime) !important; box-shadow: 0 0 10px var(--nm-lime) !important; }
+.nav__dropdown-menu { border-color: var(--nm-line) !important; background: #0c1a33 !important; }
+.nav__dropdown-menu a:hover, .nav__dropdown-menu a.is-active { color: var(--nm-lime) !important; }
+.nav__cta, .btn--primary, .contact-submit, .map-button:hover {
+  color: #071328 !important;
+  background: var(--nm-lime) !important;
+  border-color: var(--nm-lime) !important;
+  box-shadow: 0 8px 24px rgba(54,174,255,.16) !important;
+}
+.nav__cta:hover, .btn--primary:hover, .contact-submit:hover { transform: translateY(-2px); filter: brightness(1.06); }
+.btn--ghost { color: var(--nm-white) !important; border-color: var(--nm-line) !important; background: rgba(255,255,255,.025) !important; }
+.btn--outline { color: var(--nm-white) !important; background: transparent !important; border-color: var(--nm-line) !important; }
+.btn--ghost:hover, .btn--outline:hover { border-color: var(--nm-lime) !important; color: var(--nm-lime) !important; }
+
+/* Convert legacy blue accents to the new lime brand color. */
+[style*="79, 184, 255"], [style*="79,156,255"], [style*="0, 194, 255"] { color: var(--nm-lime) !important; }
+[class*="icon"], [class*="badge"], [class*="number"], [class*="check"] { --blue: var(--nm-lime); }
+.card__icon, [class*="icon-box"] { color: var(--nm-lime) !important; background: rgba(54,174,255,.09) !important; }
+
+/* Dark forms with clear focus states. */
+input, textarea, select {
+  color: var(--nm-white) !important;
+  background: rgba(255,255,255,.045) !important;
+  border-color: var(--nm-line) !important;
+}
+input::placeholder, textarea::placeholder { color: #7788a6 !important; }
+input:focus, textarea:focus, select:focus {
+  border-color: rgba(54,174,255,.72) !important;
+  box-shadow: 0 0 0 4px rgba(54,174,255,.09) !important;
+}
+label { color: #d8dbd0; }
+
+/* Footer and CTA sections. */
+.footer, .cta {
+  color: var(--nm-white) !important;
+  background: linear-gradient(145deg, #0b1931, #050c1b) !important;
+  border-color: var(--nm-line) !important;
+}
+.footer h4::after { background: var(--nm-lime) !important; }
+.footer__talk-title span, .footer__contact li svg { color: var(--nm-lime) !important; }
+.footer__bottom { background: rgba(255,255,255,.025) !important; border-color: var(--nm-line) !important; }
+.footer__bottom span:first-child::before { background: var(--nm-lime) !important; box-shadow: 0 0 10px rgba(54,174,255,.45) !important; }
+.cta p { color: var(--nm-muted) !important; }
+
+img { height: auto; }
+:focus-visible { outline: 2px solid var(--nm-lime); outline-offset: 3px; }
+
+/* Home page has its own legacy variables; map them to the logo palette too. */
+html body .home-page {
+  --home-bg: #061126;
+  --home-bg-soft: #0c1a33;
+  --home-lime: #35c8f4;
+  --home-text: #f5f8ff;
+  --home-border: rgba(158, 191, 241, .14);
+  color: var(--nm-white);
+  background: var(--nm-bg);
+}
+html body .home-page .section,
+html body .home-page .section.section--alt,
+html body .home-page .section.section--dark,
+html body .home-page .stats,
+html body .home-page .client-logo-card,
+html body .home-page .digital-philosophy__content,
+html body .home-page .final-advantage {
+  color: var(--nm-white) !important;
+  background: #09162b !important;
+  border-color: var(--nm-line) !important;
+}
+html body .home-page .card,
+html body .home-page .principle-card,
+html body .home-page .service-card,
+html body .home-page .feature-stat-card,
+html body .home-page .why-feature-card,
+html body .home-page .pricing-card,
+html body .home-page .advantage-card,
+html body .home-page .testimonial-card,
+html body .home-page .home-image-card,
+html body .home-page .hero-marketing-card,
+html body .home-page .process,
+html body .home-page .value,
+html body .home-page .premium-support,
+html body .home-page .faq-item {
+  color: var(--nm-white) !important;
+  background: linear-gradient(145deg, #10203a, #09152a) !important;
+  border-color: var(--nm-line) !important;
+}
+html body .home-page .cta {
+  color: var(--nm-white) !important;
+  background: linear-gradient(145deg, #0b1931, #050c1b) !important;
+}
+html body .home-faq-section .faq-item > summary {
+  color: #ffffff !important;
+}
+html body .home-page .cta .btn--primary,
+html body .home-page .pricing-card--featured .pricing-btn {
+  color: #071328 !important;
+  background: var(--nm-accent) !important;
+  border-color: var(--nm-accent) !important;
+}
+
+@media (max-width: 700px) {
+  .container { width: min(100% - 32px, var(--container)); }
+  .nav { padding-top: 8px !important; }
+  .nav__inner { background: rgba(5,14,31,.96) !important; }
+  h1 { letter-spacing: -.04em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+
+
+
+html body .about-faq-list .faq-item > summary,
+html body .about-faq-list .faq-item > p {
+  color: #ffffff !important;
+}
+

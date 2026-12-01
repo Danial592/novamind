@@ -1,0 +1,1772 @@
+/* =========================================================
+   NOVAMIND FAQ PAGE
+   ========================================================= */
+
+.faq-hero {
+  position: relative;
+  min-height: 500px;
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      circle at 82% 25%,
+      rgba(79, 156, 255, 0.20),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 15% 80%,
+      rgba(69, 215, 255, 0.10),
+      transparent 28%
+    ),
+    linear-gradient(
+      135deg,
+      #06101e 0%,
+      #0a1a2d 52%,
+      #071322 100%
+    );
+
+  color: #fff;
+}
+
+
+/* =========================================================
+   FAQ HERO PATTERN
+   ========================================================= */
+
+.faq-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+
+  background-image:
+    linear-gradient(
+      30deg,
+      transparent 48%,
+      rgba(79, 156, 255, 0.08) 49%,
+      transparent 50%
+    ),
+    linear-gradient(
+      150deg,
+      transparent 48%,
+      rgba(69, 215, 255, 0.055) 49%,
+      transparent 50%
+    );
+
+  background-size: 90px 90px;
+  opacity: 0.55;
+}
+
+
+/* connected knowledge nodes */
+
+.faq-hero::after {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+
+  right: -170px;
+  top: -190px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(79, 156, 255, 0.14);
+
+  box-shadow:
+    0 0 0 45px rgba(79, 156, 255, 0.025),
+    0 0 0 95px rgba(79, 156, 255, 0.018),
+    0 0 0 150px rgba(69, 215, 255, 0.012);
+
+  pointer-events: none;
+}
+
+
+/* extra small nodes */
+
+.faq-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.faq-hero .container::before,
+.faq-hero .container::after {
+  content: "";
+  position: absolute;
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #4f9cff;
+
+  box-shadow:
+    0 0 20px rgba(79, 156, 255, 0.8),
+    0 0 45px rgba(79, 156, 255, 0.35);
+
+  opacity: 0.8;
+}
+
+.faq-hero .container::before {
+  right: 17%;
+  top: 25%;
+}
+
+.faq-hero .container::after {
+  right: 34%;
+  bottom: 20%;
+  background: #45d7ff;
+}
+
+
+/* =========================================================
+   HERO CONTENT
+   ========================================================= */
+
+.faq-hero .eyebrow {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 9px 15px;
+  margin-bottom: 22px;
+
+  border: 1px solid rgba(121, 184, 255, 0.24);
+  border-radius: 999px;
+
+  background: rgba(79, 156, 255, 0.08);
+
+  color: #79b8ff;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 1.4px;
+}
+
+.faq-hero h1 {
+  max-width: 850px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.04;
+
+  letter-spacing: -2.8px;
+  font-weight: 800;
+}
+
+.faq-hero p {
+  max-width: 670px;
+
+  margin: 24px 0 0;
+
+  color: rgba(225, 238, 249, 0.68);
+
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   MAIN FAQ SECTION
+   ========================================================= */
+
+.faq-section {
+  position: relative;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 90% 15%,
+      rgba(79, 156, 255, 0.10),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at 5% 85%,
+      rgba(69, 215, 255, 0.07),
+      transparent 25%
+    ),
+    linear-gradient(
+      135deg,
+      #eef5f9 0%,
+      #e3edf4 52%,
+      #edf4f8 100%
+    );
+}
+
+
+/* FAQ background pattern */
+
+.faq-section::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(
+      rgba(79, 156, 255, 0.17) 1px,
+      transparent 1px
+    );
+
+  background-size: 30px 30px;
+
+  opacity: 0.42;
+
+  mask-image:
+    linear-gradient(
+      to bottom right,
+      black,
+      transparent 75%
+    );
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+   ========================================================= */
+
+.faq-section .section-title {
+  position: relative;
+  z-index: 2;
+}
+
+.faq-section .section-title h2 {
+  color: #111827 !important;
+}
+
+.faq-section .section-title p {
+  color: #63778a !important;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.faq-search {
+  position: relative;
+  z-index: 3;
+
+  max-width: 760px;
+
+  margin: 42px auto 50px;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 0 20px;
+
+  min-height: 62px;
+
+  border-radius: 17px;
+
+  border: 1px solid rgba(79, 156, 255, 0.20);
+
+  background:
+    rgba(255, 255, 255, 0.76);
+
+  box-shadow:
+    0 18px 45px rgba(38, 70, 98, 0.09);
+
+  backdrop-filter: blur(14px);
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.faq-search:focus-within {
+  border-color: rgba(79, 156, 255, 0.52);
+
+  box-shadow:
+    0 20px 50px rgba(38, 70, 98, 0.13),
+    0 0 0 4px rgba(79, 156, 255, 0.08);
+}
+
+.faq-search svg {
+  flex: 0 0 auto;
+
+  color: #4f9cff;
+}
+
+.faq-search input {
+  width: 100%;
+
+  border: 0;
+  outline: 0;
+
+  background: transparent;
+
+  color: #162235;
+
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.faq-search input::placeholder {
+  color: #8a9aaa;
+}
+
+
+/* =========================================================
+   FAQ LAYOUT
+   ========================================================= */
+
+.faq-layout {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns: 260px 1fr;
+
+  gap: 34px;
+
+  align-items: start;
+}
+
+
+/* =========================================================
+   CATEGORIES
+   ========================================================= */
+
+.faq-categories {
+  position: sticky;
+  top: 100px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+
+  padding: 15px;
+
+  border-radius: 22px;
+
+  border: 1px solid rgba(100, 150, 185, 0.16);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.80),
+      rgba(234, 243, 248, 0.72)
+    );
+
+  box-shadow:
+    0 20px 45px rgba(36, 67, 93, 0.08);
+
+  backdrop-filter: blur(12px);
+}
+
+
+/* category buttons */
+
+.faq-category {
+  position: relative;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  min-height: 50px;
+
+  padding: 0 14px;
+
+  border: 1px solid transparent;
+  border-radius: 13px;
+
+  background: transparent;
+
+  color: #52677b;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.faq-category svg {
+  flex: 0 0 auto;
+
+  color: #6d8397;
+
+  transition: color 0.25s ease;
+}
+
+.faq-category:hover {
+  color: #18263a;
+
+  background: rgba(79, 156, 255, 0.07);
+
+  transform: translateX(3px);
+}
+
+.faq-category:hover svg {
+  color: #4f9cff;
+}
+
+
+/* active */
+
+.faq-category.is-active {
+  color: #fff;
+
+  background:
+    linear-gradient(
+      100deg,
+      #347fdc,
+      #4f9cff
+    );
+
+  border-color: rgba(255, 255, 255, 0.15);
+
+  box-shadow:
+    0 12px 25px rgba(79, 156, 255, 0.22);
+}
+
+.faq-category.is-active svg {
+  color: #fff;
+}
+
+
+/* =========================================================
+   FAQ LIST
+   ========================================================= */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+
+/* =========================================================
+   FAQ ITEM
+   ========================================================= */
+
+.faq-item {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 17px;
+
+  border: 1px solid rgba(95, 142, 174, 0.17);
+
+  background:
+    rgba(255, 255, 255, 0.76);
+
+  box-shadow:
+    0 12px 32px rgba(38, 70, 98, 0.06);
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.faq-item:hover {
+  transform: translateY(-2px);
+
+  border-color: rgba(79, 156, 255, 0.26);
+
+  box-shadow:
+    0 18px 40px rgba(38, 70, 98, 0.10);
+}
+
+.faq-item.is-open {
+  border-color: rgba(79, 156, 255, 0.34);
+
+  box-shadow:
+    0 20px 45px rgba(38, 70, 98, 0.11);
+}
+
+
+/* blue side indicator */
+
+.faq-item::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+  bottom: 0;
+
+  width: 3px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #4f9cff,
+      #45d7ff
+    );
+
+  opacity: 0;
+
+  transition: opacity 0.25s ease;
+}
+
+.faq-item.is-open::before {
+  opacity: 1;
+}
+
+
+/* =========================================================
+   QUESTION
+   ========================================================= */
+
+.faq-question {
+  width: 100%;
+
+  min-height: 72px;
+
+  padding: 18px 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 25px;
+
+  border: 0;
+
+  background: transparent;
+
+  color: #172337;
+
+  font-family: inherit;
+
+  font-size: 15px;
+  font-weight: 750;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.faq-question span {
+  line-height: 1.5;
+}
+
+.faq-question svg {
+  flex: 0 0 auto;
+
+  color: #6d8397;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.faq-item:hover .faq-question svg {
+  color: #4f9cff;
+}
+
+.faq-item.is-open .faq-question {
+  color: #1f65b4;
+}
+
+.faq-item.is-open .faq-question svg {
+  color: #4f9cff;
+
+  transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   ANSWER
+   ========================================================= */
+
+.faq-answer {
+  display: grid;
+
+  grid-template-rows: 0fr;
+
+  transition:
+    grid-template-rows 0.35s ease;
+}
+
+.faq-answer > p {
+  overflow: hidden;
+
+  margin: 0;
+
+  padding: 0 22px;
+
+  color: #66798c;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  opacity: 0;
+
+  transition:
+    opacity 0.25s ease,
+    padding 0.35s ease;
+}
+
+.faq-item.is-open .faq-answer {
+  grid-template-rows: 1fr;
+}
+
+.faq-item.is-open .faq-answer > p {
+  padding:
+    0 22px 23px 22px;
+
+  opacity: 1;
+}
+
+
+/* =========================================================
+   EMPTY RESULT
+   ========================================================= */
+
+.faq-empty {
+  min-height: 230px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 35px;
+
+  border-radius: 20px;
+
+  border: 1px dashed rgba(79, 156, 255, 0.28);
+
+  background:
+    rgba(255, 255, 255, 0.60);
+
+  text-align: center;
+}
+
+.faq-empty h3 {
+  margin: 0 0 8px;
+
+  color: #172337;
+
+  font-size: 21px;
+}
+
+.faq-empty p {
+  margin: 0;
+
+  color: #708397;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   SUBTLE QUESTION NUMBER EFFECT
+   ========================================================= */
+
+.faq-item:nth-child(3n + 1)::after {
+  content: "?";
+
+  position: absolute;
+
+  right: 18px;
+  bottom: -24px;
+
+  color: rgba(79, 156, 255, 0.035);
+
+  font-size: 105px;
+  font-weight: 900;
+
+  line-height: 1;
+
+  pointer-events: none;
+}
+
+.faq-item.is-open:nth-child(3n + 1)::after {
+  color: rgba(79, 156, 255, 0.055);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .faq-hero {
+    min-height: 440px;
+  }
+
+  .faq-layout {
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+  }
+
+  .faq-categories {
+    padding: 12px;
+  }
+
+  .faq-category {
+    font-size: 12px;
+  }
+}
+
+
+@media (max-width: 800px) {
+
+  .faq-hero {
+    min-height: 420px;
+  }
+
+  .faq-hero h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .faq-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-categories {
+    position: relative;
+    top: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 8px;
+  }
+
+  .faq-category {
+    min-height: 48px;
+  }
+
+  .faq-search {
+    margin-bottom: 35px;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .faq-hero {
+    min-height: 390px;
+  }
+
+  .faq-hero h1 {
+    font-size: 39px;
+    line-height: 1.08;
+  }
+
+  .faq-hero p {
+    font-size: 15px;
+  }
+
+  .faq-hero::after {
+    width: 430px;
+    height: 430px;
+
+    right: -220px;
+    top: -100px;
+  }
+
+  .faq-search {
+    min-height: 57px;
+
+    padding: 0 16px;
+
+    border-radius: 14px;
+
+    margin-top: 32px;
+  }
+
+  .faq-categories {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-category {
+    min-height: 50px;
+  }
+
+  .faq-question {
+    min-height: 66px;
+
+    padding: 17px 18px;
+
+    font-size: 14px;
+  }
+
+  .faq-item.is-open .faq-answer > p {
+    padding:
+      0 18px 20px 18px;
+  }
+}
+
+
+@media (max-width: 420px) {
+
+  .faq-hero h1 {
+    font-size: 34px;
+  }
+
+  .faq-hero p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .faq-question {
+    gap: 15px;
+  }
+
+  .faq-question svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .faq-search input {
+    font-size: 13px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   NOVAMIND — OUR TEAM PAGE
+   ========================================================= */
+
+.team-hero {
+  position: relative;
+  min-height: 540px;
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  color: #fff;
+
+  background:
+    radial-gradient(
+      circle at 78% 25%,
+      rgba(79, 156, 255, 0.20),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at 18% 80%,
+      rgba(137, 124, 255, 0.10),
+      transparent 25%
+    ),
+    linear-gradient(
+      135deg,
+      #06101e 0%,
+      #0a192b 52%,
+      #071322 100%
+    );
+}
+
+
+/* =========================================================
+   TEAM HERO — NETWORK PATTERN
+   ========================================================= */
+
+.team-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+
+  background-image:
+    linear-gradient(
+      120deg,
+      transparent 47%,
+      rgba(79, 156, 255, 0.10) 48%,
+      transparent 49%
+    ),
+    linear-gradient(
+      60deg,
+      transparent 47%,
+      rgba(69, 215, 255, 0.07) 48%,
+      transparent 49%
+    );
+
+  background-size: 105px 105px;
+
+  opacity: 0.5;
+}
+
+
+/* large network circles */
+
+.team-hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 720px;
+  height: 720px;
+
+  right: -230px;
+  top: -240px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(79, 156, 255, 0.13);
+
+  box-shadow:
+    0 0 0 60px rgba(79, 156, 255, 0.025),
+    0 0 0 125px rgba(79, 156, 255, 0.018),
+    0 0 0 190px rgba(69, 215, 255, 0.012);
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   HERO CONTENT
+   ========================================================= */
+
+.team-hero .container {
+  position: relative;
+  z-index: 3;
+}
+
+.team-hero .eyebrow {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 9px 16px;
+  margin-bottom: 23px;
+
+  border-radius: 999px;
+
+  border: 1px solid rgba(121, 184, 255, 0.25);
+
+  background: rgba(79, 156, 255, 0.08);
+
+  color: #79b8ff;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.team-hero h1 {
+  max-width: 800px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-size: clamp(52px, 7vw, 82px);
+
+  line-height: 1;
+
+  letter-spacing: -3px;
+
+  font-weight: 800;
+}
+
+.team-hero p {
+  max-width: 650px;
+
+  margin: 25px 0 0;
+
+  color: rgba(226, 239, 249, 0.68);
+
+  font-size: 17px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   SMALL NETWORK NODES
+   ========================================================= */
+
+.team-hero .container::before,
+.team-hero .container::after {
+  content: "";
+
+  position: absolute;
+
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+
+  background: #4f9cff;
+
+  box-shadow:
+    0 0 15px rgba(79, 156, 255, 0.9),
+    0 0 40px rgba(79, 156, 255, 0.35);
+}
+
+.team-hero .container::before {
+  right: 25%;
+  top: 20%;
+}
+
+.team-hero .container::after {
+  right: 11%;
+  bottom: 22%;
+
+  background: #45d7ff;
+}
+
+
+/* =========================================================
+   TEAM INTRO SECTION
+   ========================================================= */
+
+.team-intro {
+  position: relative;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 8% 15%,
+      rgba(79, 156, 255, 0.10),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 92% 80%,
+      rgba(137, 124, 255, 0.08),
+      transparent 25%
+    ),
+    linear-gradient(
+      135deg,
+      #eef5f9 0%,
+      #e1ecf3 50%,
+      #edf4f8 100%
+    );
+}
+
+
+/* team section pattern */
+
+.team-intro::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(79, 156, 255, 0.07) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      rgba(79, 156, 255, 0.07) 1px,
+      transparent 1px
+    );
+
+  background-size: 75px 75px;
+
+  opacity: 0.45;
+
+  mask-image:
+    radial-gradient(
+      circle at center,
+      black,
+      transparent 78%
+    );
+
+  pointer-events: none;
+}
+
+
+/* section title */
+
+.team-intro .section-title {
+  position: relative;
+  z-index: 2;
+}
+
+.team-intro .section-title h2 {
+  color: #111827 !important;
+}
+
+.team-intro .section-title p {
+  color: #65798c !important;
+}
+
+
+/* =========================================================
+   TEAM GRID
+   ========================================================= */
+
+.team-grid {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 22px;
+
+  margin-top: 55px;
+}
+
+
+/* =========================================================
+   TEAM CARD
+   ========================================================= */
+
+.team-card {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.94),
+      rgba(235, 243, 248, 0.88)
+    );
+
+  border: 1px solid rgba(91, 139, 171, 0.18);
+
+  box-shadow:
+    0 20px 45px rgba(34, 67, 95, 0.10);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+
+  border-color: rgba(79, 156, 255, 0.34);
+
+  box-shadow:
+    0 30px 65px rgba(31, 68, 100, 0.17);
+}
+
+
+/* first card slightly elevated */
+
+.team-card:nth-child(1) {
+  transform: translateY(-10px);
+}
+
+.team-card:nth-child(1):hover {
+  transform: translateY(-18px);
+}
+
+
+/* =========================================================
+   TEAM IMAGE
+   ========================================================= */
+
+.team-image-wrap {
+  position: relative;
+
+  height: 330px;
+
+  overflow: hidden;
+
+  background: #102238;
+}
+
+
+/* image */
+
+.team-image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  filter:
+    saturate(0.86)
+    contrast(1.04);
+
+  transition:
+    transform 0.7s ease,
+    filter 0.5s ease;
+}
+
+.team-card:hover .team-image {
+  transform: scale(1.07);
+
+  filter:
+    saturate(1)
+    contrast(1.06);
+}
+
+
+/* image gradient */
+
+.team-image-wrap::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(4, 14, 27, 0.72) 0%,
+      rgba(4, 14, 27, 0.18) 42%,
+      transparent 70%
+    );
+
+  pointer-events: none;
+}
+
+
+/* blue image glow */
+
+.team-image-wrap::before {
+  content: "";
+
+  position: absolute;
+
+  width: 150px;
+  height: 150px;
+
+  right: -70px;
+  top: -70px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(79, 156, 255, 0.42),
+      transparent 70%
+    );
+
+  z-index: 2;
+
+  opacity: 0;
+
+  transition: opacity 0.4s ease;
+}
+
+.team-card:hover .team-image-wrap::before {
+  opacity: 1;
+}
+
+
+/* =========================================================
+   SOCIAL BUTTONS
+   ========================================================= */
+
+.team-socials {
+  position: absolute;
+
+  right: 16px;
+  top: 16px;
+
+  z-index: 5;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+  opacity: 0;
+
+  transform: translateX(12px);
+
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+.team-card:hover .team-socials {
+  opacity: 1;
+
+  transform: translateX(0);
+}
+
+.team-socials a {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  border: 1px solid rgba(255, 255, 255, 0.22);
+
+  background:
+    rgba(7, 20, 36, 0.70);
+
+  color: #fff;
+
+  text-decoration: none;
+
+  backdrop-filter: blur(10px);
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.team-socials a:hover {
+  background: #4f9cff;
+
+  transform: scale(1.08);
+}
+
+
+/* =========================================================
+   TEAM CARD BODY
+   ========================================================= */
+
+.team-card-body {
+  position: relative;
+
+  padding: 25px 23px 24px;
+}
+
+.team-role {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #4f9cff;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.1px;
+
+  text-transform: uppercase;
+}
+
+.team-card-body h3 {
+  margin: 0;
+
+  color: #172337;
+
+  font-size: 22px;
+
+  line-height: 1.2;
+
+  letter-spacing: -0.5px;
+}
+
+.team-card-body p {
+  margin: 12px 0 20px;
+
+  color: #697b8d;
+
+  font-size: 13px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   TEAM LINK
+   ========================================================= */
+
+.team-link {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color: #285e98;
+
+  font-size: 12px;
+
+  font-weight: 800;
+
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    gap 0.25s ease;
+}
+
+.team-link span {
+  font-size: 17px;
+
+  line-height: 1;
+
+  transition:
+    transform 0.25s ease;
+}
+
+.team-link:hover {
+  color: #4f9cff;
+
+  gap: 10px;
+}
+
+.team-link:hover span {
+  transform: translate(2px, -2px);
+}
+
+
+/* =========================================================
+   CARD NUMBER / DECORATION
+   ========================================================= */
+
+.team-card::after {
+  content: "";
+
+  position: absolute;
+
+  right: -25px;
+  bottom: -25px;
+
+  width: 100px;
+  height: 100px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(79, 156, 255, 0.10);
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   TEAM VALUES
+   ========================================================= */
+
+.team-values {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 0;
+
+  margin-top: 75px;
+
+  padding: 0;
+
+  border-top: 1px solid rgba(74, 118, 150, 0.18);
+}
+
+
+/* value item */
+
+.team-values > div {
+  position: relative;
+
+  padding: 34px 35px 20px;
+
+  border-right: 1px solid rgba(74, 118, 150, 0.16);
+}
+
+.team-values > div:first-child {
+  padding-left: 0;
+}
+
+.team-values > div:last-child {
+  border-right: 0;
+}
+
+
+/* connection line */
+
+.team-values > div::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: -4px;
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #4f9cff;
+
+  box-shadow:
+    0 0 0 5px rgba(79, 156, 255, 0.09),
+    0 0 15px rgba(79, 156, 255, 0.35);
+}
+
+.team-values > div:first-child::before {
+  left: 0;
+}
+
+.team-values > div:not(:first-child)::before {
+  left: 35px;
+}
+
+
+/* value number */
+
+.team-value-number {
+  display: block;
+
+  margin-bottom: 13px;
+
+  color: #4f9cff;
+
+  font-size: 11px;
+
+  font-weight: 900;
+
+  letter-spacing: 1.5px;
+}
+
+
+/* value heading */
+
+.team-values h3 {
+  margin: 0 0 9px;
+
+  color: #172337;
+
+  font-size: 20px;
+
+  line-height: 1.25;
+}
+
+
+/* value text */
+
+.team-values p {
+  max-width: 300px;
+
+  margin: 0;
+
+  color: #6a7d8f;
+
+  font-size: 13px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .team-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+  }
+
+  .team-image-wrap {
+    height: 360px;
+  }
+
+  .team-card:nth-child(1) {
+    transform: none;
+  }
+
+  .team-card:nth-child(1):hover {
+    transform: translateY(-10px);
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE — SMALL TABLET
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .team-hero {
+    min-height: 440px;
+  }
+
+  .team-hero h1 {
+    font-size: 52px;
+
+    letter-spacing: -2px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+  }
+
+  .team-image-wrap {
+    height: 300px;
+  }
+
+  .team-card-body {
+    padding: 22px 19px;
+  }
+
+  .team-card-body h3 {
+    font-size: 20px;
+  }
+
+  .team-values {
+    grid-template-columns: 1fr;
+
+    margin-top: 60px;
+  }
+
+  .team-values > div,
+  .team-values > div:first-child {
+    padding:
+      30px 0;
+
+    border-right: 0;
+
+    border-bottom: 1px solid rgba(74, 118, 150, 0.16);
+  }
+
+  .team-values > div:last-child {
+    border-bottom: 0;
+  }
+
+  .team-values > div::before,
+  .team-values > div:not(:first-child)::before {
+    left: 0;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .team-hero {
+    min-height: 390px;
+  }
+
+  .team-hero h1 {
+    font-size: 43px;
+
+    letter-spacing: -1.5px;
+  }
+
+  .team-hero p {
+    font-size: 15px;
+  }
+
+  .team-hero::after {
+    width: 470px;
+    height: 470px;
+
+    right: -260px;
+    top: -100px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+
+    gap: 22px;
+
+    margin-top: 40px;
+  }
+
+  .team-image-wrap {
+    height: 390px;
+  }
+
+  .team-card {
+    border-radius: 21px;
+  }
+
+  .team-card-body {
+    padding: 24px 22px 25px;
+  }
+
+  .team-card-body h3 {
+    font-size: 22px;
+  }
+
+  .team-socials {
+    opacity: 1;
+
+    transform: none;
+  }
+
+  .team-values {
+    margin-top: 50px;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE — SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .team-hero h1 {
+    font-size: 37px;
+  }
+
+  .team-hero p {
+    font-size: 14px;
+
+    line-height: 1.7;
+  }
+
+  .team-image-wrap {
+    height: 350px;
+  }
+
+  .team-card-body p {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "NovaMind: Start website (Vite)",
+      "type": "shell",
+      "command": "if (!(Test-Path 'node_modules')) { npm install }; npm run dev",
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "novamind-vite",
+        "pattern": { "regexp": "^((?!)|x)$", "message": 1 },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*",
+          "endsPattern": "http://localhost:5173/"
+        }
+      },
+      "presentation": { "reveal": "always", "panel": "dedicated", "group": "novamind" }
+    },
+    {
+      "label": "NovaMind: Start API (Express)",
+      "type": "shell",
+      "command": "if (!(Test-Path 'node_modules')) { npm install }; npm run dev",
+      "options": { "cwd": "${workspaceFolder}/backend" },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "novamind-api",
+        "pattern": { "regexp": "^((?!)|x)$", "message": 1 },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*",
+          "endsPattern": "NovaMind backend running on http://localhost:5000"
+        }
+      },
+      "presentation": { "reveal": "always", "panel": "dedicated", "group": "novamind" }
+    },
+    {
+      "label": "NovaMind: Run website + API",
+      "dependsOn": [
+        "NovaMind: Start website (Vite)",
+        "NovaMind: Start API (Express)"
+      ],
+      "dependsOrder": "parallel",
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
